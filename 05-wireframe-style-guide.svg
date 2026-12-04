@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1000" viewBox="0 0 1440 1000">
+<rect width="1440" height="1000" fill="#f7f7f7"/>
+<style>text{font-family:Arial,sans-serif;fill:#333}.label{font-size:14px;fill:#777}.small{font-size:18px}.medium{font-size:25px;font-weight:bold}.large{font-size:42px;font-weight:bold}.box{fill:#fff;stroke:#888;stroke-width:2}.muted{fill:#e8e8e8;stroke:#999;stroke-width:1.5}</style>
+<rect x="0" y="0" width="1440" height="92" class="box"/>
+<text x="80" y="56" class="medium">TECHFLOW</text><text x="690" y="54" class="small">Style Guide / Design Foundations</text>
+<text x="80" y="160" class="large">Wireframe Style Guide</text>
+<text x="80" y="205" class="label">BASIC RULES USED ACROSS ALL FOUR WEBSITE PAGES</text>
+<rect x="80" y="250" width="390" height="270" class="box"/>
+<text x="110" y="295" class="medium">Typography</text>
+<text x="110" y="350" class="large">Heading</text><text x="110" y="395" class="medium">Section title</text><text x="110" y="435" class="small">Body text / supporting copy</text><text x="110" y="480" class="label">Small labels and helper text</text>
+<rect x="525" y="250" width="390" height="270" class="box"/>
+<text x="555" y="295" class="medium">Spacing</text>
+<rect x="555" y="335" width="60" height="18" class="muted"/><text x="635" y="350" class="small">Small gap – 16 px</text>
+<rect x="555" y="385" width="100" height="18" class="muted"/><text x="675" y="400" class="small">Medium – 24 px</text>
+<rect x="555" y="435" width="150" height="18" class="muted"/><text x="725" y="450" class="small">Large – 40 px</text>
+<rect x="970" y="250" width="390" height="270" class="box"/>
+<text x="1000" y="295" class="medium">Layout grid</text>
+<rect x="1000" y="330" width="95" height="130" class="muted"/><rect x="1110" y="330" width="95" height="130" class="muted"/><rect x="1220" y="330" width="110" height="130" class="muted"/>
+<text x="1000" y="490" class="label">Consistent columns and alignment</text>
+<text x="80" y="600" class="medium">Reusable interface patterns</text>
+<rect x="80" y="640" width="390" height="230" class="box"/><text x="110" y="685" class="medium">Navigation</text><rect x="110" y="715" width="330" height="55" class="muted"/><text x="130" y="750" class="small">Logo  |  Links  |  CTA</text>
+<rect x="525" y="640" width="390" height="230" class="box"/><text x="555" y="685" class="medium">Button</text><rect x="555" y="720" width="180" height="55" class="dark"/><text x="585" y="755" class="small">Primary action</text>
+<rect x="970" y="640" width="390" height="230" class="box"/><text x="1000" y="685" class="medium">Content card</text><rect x="1000" y="715" width="330" height="110" class="muted"/><text x="1025" y="760" class="small">Title + short description</text>
+<rect x="0" y="950" width="1440" height="50" class="muted"/><text x="80" y="982" class="small">TECHFLOW  |  WIREFRAME STYLE GUIDE</text></svg>
